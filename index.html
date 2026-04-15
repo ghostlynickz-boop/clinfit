@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ClinFit — Plataforma de gestão para nutricionistas e personal trainers. Gerencie clientes, agenda e pagamentos em um só lugar." />
+  <meta name="keywords" content="nutricionista, personal trainer, gestão de clientes, agenda, financeiro, software, ClinFit" />
+  <meta name="author" content="ClinFit" />
+  <meta property="og:title" content="ClinFit — Gestão para Nutricionistas e Personal Trainers" />
+  <meta property="og:description" content="Gerencie seus clientes, agenda e pagamentos em um só lugar. A plataforma feita para profissionais que querem organização sem complicação." />
+  <meta property="og:type" content="website" />
+  <title>ClinFit — Gestão para Nutricionistas e Personal Trainers</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Preconnect for Google Fonts performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- =============================================
+       NAVBAR
+       ============================================= -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="container">
+      <nav class="navbar__inner" aria-label="Navegação principal">
+        <a href="#" class="navbar__brand" aria-label="ClinFit — página inicial">
+          <img src="assets/logo-clean.png" alt="" class="navbar__logo-icon" aria-hidden="true" />
+          <span class="navbar__logo-text">ClinFit</span>
+        </a>
+        <a href="#preco" class="btn btn--green">Começar agora</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =============================================
+         HERO
+         ============================================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+
+        <div class="hero__badge">
+          <span class="hero__badge-dot" aria-hidden="true"></span>
+          Novo para nutricionistas e personal trainers
+        </div>
+
+        <h1 class="hero__title" id="hero-title">
+          Gerencie seus clientes, agenda e pagamentos em um só lugar
+        </h1>
+
+        <p class="hero__subtitle">
+          A plataforma feita para profissionais que querem organização sem complicação.
+        </p>
+
+        <div class="hero__cta-wrapper">
+          <a href="https://pay.kirvano.com/90841ebf-1ced-44a7-9682-f47272372d9a"
+             class="btn btn--green btn--lg"
+             target="_blank"
+             rel="noopener noreferrer">
+            Começar agora por R$&nbsp;97/mês
+          </a>
+          <p class="hero__disclaimer">Sem plano gratuito. Cancele quando quiser.</p>
+        </div>
+
+        <!-- Dashboard Mockup -->
+        <div class="hero__mockup" role="img" aria-label="Prévia do dashboard ClinFit">
+          <!-- Window chrome -->
+          <div class="mockup__topbar">
+            <span class="mockup__dot mockup__dot--red"></span>
+            <span class="mockup__dot mockup__dot--yellow"></span>
+            <span class="mockup__dot mockup__dot--green"></span>
+          </div>
+
+          <!-- Metric cards -->
+          <div class="mockup__metrics">
+            <div class="metric-card">
+              <p class="metric-card__label">Clientes ativos</p>
+              <p class="metric-card__value">48</p>
+              <p class="metric-card__sub">+3 este mês</p>
+            </div>
+            <div class="metric-card">
+              <p class="metric-card__label">Sessões esta semana</p>
+              <p class="metric-card__value">21</p>
+              <p class="metric-card__sub">+12% vs anterior</p>
+            </div>
+            <div class="metric-card">
+              <p class="metric-card__label">Receita mensal</p>
+              <p class="metric-card__value">R$&nbsp;4.656</p>
+              <p class="metric-card__sub">↑ em dia</p>
+            </div>
+            <div class="metric-card">
+              <p class="metric-card__label">Inadimplentes</p>
+              <p class="metric-card__value">2</p>
+              <p class="metric-card__sub">Pendência: R$ 194</p>
+            </div>
+          </div>
+
+          <!-- Chart + Client list -->
+          <div class="mockup__body">
+            <div class="mockup__chart">
+              <p class="mockup__chart-label">Sessões por semana</p>
+              <div class="chart-bars" aria-hidden="true">
+                <div class="chart-bar" style="height: 40%"></div>
+                <div class="chart-bar" style="height: 60%"></div>
+                <div class="chart-bar" style="height: 50%"></div>
+                <div class="chart-bar chart-bar--active" style="height: 80%"></div>
+                <div class="chart-bar" style="height: 70%"></div>
+                <div class="chart-bar chart-bar--active" style="height: 90%"></div>
+                <div class="chart-bar" style="height: 65%"></div>
+              </div>
+            </div>
+
+            <div class="mockup__list">
+              <p class="mockup__list-title">Próximas consultas</p>
+              <div class="mockup__client">
+                <div class="client-avatar">AM</div>
+                <div class="client-info">
+                  <p class="client-info__name">Ana Martins</p>
+                  <p class="client-info__status">Hoje, 10h00</p>
+                </div>
+              </div>
+              <div class="mockup__client">
+                <div class="client-avatar">RS</div>
+                <div class="client-info">
+                  <p class="client-info__name">Rafael Silva</p>
+                  <p class="client-info__status">Hoje, 11h30</p>
+                </div>
+              </div>
+              <div class="mockup__client">
+                <div class="client-avatar">LC</div>
+                <div class="client-info">
+                  <p class="client-info__name">Larissa Costa</p>
+                  <p class="client-info__status">Amanhã, 09h00</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /mockup -->
+
+      </div>
+    </section>
+
+    <!-- =============================================
+         DORES
+         ============================================= -->
+    <section aria-labelledby="dores-title">
+      <div class="container">
+        <p class="section__eyebrow">Problemas reais</p>
+        <h2 class="section__title" id="dores-title">Chega de perder tempo com isso</h2>
+        <p class="section__subtitle">
+          Se você se identificou com algum desses cenários, o ClinFit foi feito para você.
+        </p>
+
+        <div class="dores__grid">
+
+          <!-- Card 1 -->
+          <article class="dor-card">
+            <div class="dor-card__icon" aria-hidden="true">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2a4 4 0 014-4h4m0 0l-3-3m3 3l-3 3M3 7h6m-6 4h6m-6 4h6"/>
+              </svg>
+            </div>
+            <h3 class="dor-card__title">Chega de planilha</h3>
+            <p class="dor-card__desc">
+              Seus dados espalhados em Excel, caderno e WhatsApp? Isso acabou. Tudo centralizado em um só lugar.
+            </p>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="dor-card">
+            <div class="dor-card__icon" aria-hidden="true">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M21 16c0 1.1-.9 2-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h14a2 2 0 012 2v8z"/>
+              </svg>
+            </div>
+            <h3 class="dor-card__title">Chega de agendar pelo WhatsApp</h3>
+            <p class="dor-card__desc">
+              Confirmações manuais, esquecimentos e confusão. Nunca mais. Sua agenda organizada e automática.
+            </p>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="dor-card">
+            <div class="dor-card__icon" aria-hidden="true">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3 class="dor-card__title">Chega de perder pagamento</h3>
+            <p class="dor-card__desc">
+              Controle financeiro por fora da cabeça. Tudo registrado, rastreado e notificado automaticamente.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         FUNCIONALIDADES
+         ============================================= -->
+    <section aria-labelledby="features-title" style="background: #0d1117;">
+      <div class="container">
+        <p class="section__eyebrow">Funcionalidades</p>
+        <h2 class="section__title" id="features-title">Tudo que você precisa em um só lugar</h2>
+        <p class="section__subtitle">
+          Ferramentas pensadas para o dia a dia de quem vive de resultado.
+        </p>
+
+        <div class="features__grid">
+
+          <!-- Dashboard -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-card__title">Dashboard</h3>
+              <p class="feature-card__desc">Resumo do seu dia em segundos — clientes, sessões e faturamento à vista.</p>
+            </div>
+          </article>
+
+          <!-- Clientes -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-card__title">Clientes</h3>
+              <p class="feature-card__desc">Fichas completas com histórico e evolução de cada paciente ou aluno.</p>
+            </div>
+          </article>
+
+          <!-- Agenda -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-card__title">Agenda</h3>
+              <p class="feature-card__desc">Visualização semanal e agendamento rápido sem precisar do WhatsApp.</p>
+            </div>
+          </article>
+
+          <!-- Financeiro -->
+          <article class="feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="feature-card__title">Financeiro</h3>
+              <p class="feature-card__desc">Controle de pagamentos e inadimplência sem planilha e sem dor de cabeça.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         COMO FUNCIONA
+         ============================================= -->
+    <section class="howto" aria-labelledby="howto-title">
+      <div class="container">
+        <p class="section__eyebrow">Como funciona</p>
+        <h2 class="section__title" id="howto-title">Comece em 3 passos simples</h2>
+        <p class="section__subtitle">
+          Em menos de 5 minutos você já está gerenciando sua clínica pelo ClinFit.
+        </p>
+
+        <div class="howto__steps">
+
+          <article class="step-card">
+            <div class="step-card__number" aria-hidden="true">1</div>
+            <h3 class="step-card__title">Crie sua conta</h3>
+            <p class="step-card__desc">Acesso imediato após o pagamento. Nenhum processo burocrático.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card__number" aria-hidden="true">2</div>
+            <h3 class="step-card__title">Cadastre seus clientes</h3>
+            <p class="step-card__desc">Importe sua base ou adicione manualmente em segundos.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-card__number" aria-hidden="true">3</div>
+            <h3 class="step-card__title">Gerencie tudo</h3>
+            <p class="step-card__desc">Agenda, ficha e financeiro em um único lugar, sempre acessível.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =============================================
+         PREÇO
+         ============================================= -->
+    <section id="preco" aria-labelledby="pricing-title">
+      <div class="container">
+        <p class="section__eyebrow">Preço</p>
+        <h2 class="section__title" id="pricing-title">Um plano. Sem surpresas.</h2>
+        <p class="section__subtitle">
+          Sem taxa de setup. Sem plano gratuito. Sem pegadinhas.
+        </p>
+
+        <div class="pricing__wrapper">
+          <div class="pricing-card">
+
+            <span class="pricing-card__badge">Plano Profissional</span>
+
+            <p class="pricing-card__price">
+              <span>R$</span> 97
+            </p>
+            <p class="pricing-card__period">por mês</p>
+
+            <ul class="pricing-card__list" aria-label="O que está incluso">
+              <li>
+                <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                </svg>
+                Clientes ilimitados
+              </li>
+              <li>
+                <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                </svg>
+                Agenda completa
+              </li>
+              <li>
+                <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                </svg>
+                Controle financeiro
+              </li>
+              <li>
+                <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                </svg>
+                Evolução dos pacientes
+              </li>
+              <li>
+                <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                </svg>
+                Suporte por e-mail
+              </li>
+              <li>
+                <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                </svg>
+                Atualizações incluídas
+              </li>
+            </ul>
+
+            <a href="https://pay.kirvano.com/90841ebf-1ced-44a7-9682-f47272372d9a"
+               class="btn btn--green btn--lg"
+               style="width: 100%;"
+               target="_blank"
+               rel="noopener noreferrer">
+              Assinar agora
+            </a>
+
+            <p class="pricing-card__disclaimer">Cancele quando quiser</p>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="#" class="navbar__brand" aria-label="ClinFit — início">
+          <img src="assets/logo-clean.png" alt="" class="navbar__logo-icon" aria-hidden="true" />
+          <span class="navbar__logo-text">ClinFit</span>
+        </a>
+        <p class="footer__copy">© 2026 ClinFit. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =============================================
+       JAVASCRIPT — Navbar scroll effect
+       ============================================= -->
+  <script>
+    (function () {
+      var navbar = document.getElementById('navbar');
+
+      function onScroll() {
+        if (window.scrollY > 20) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+    })();
+  </script>
+
+</body>
+</html>
